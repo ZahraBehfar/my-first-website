@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Website</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background: #f0f4f8;
+            padding: 50px 20px;
+        }
+
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            max-width: 500px;
+            margin: auto;
+        }
+
+        button {
+            background: #2563eb;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        input {
+            padding: 10px;
+            margin: 15px;
+            font-size: 16px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Welcome to My Website!</h1>
+
+        <p>This is my first website hosted on GitHub.</p>
+
+        <input id="username"
+               type="text"
+               placeholder="Enter your name">
+
+        <br><br>
+
+        <button onclick="sayHello()">
+            Click Me!
+        </button>
+
+        <h2 id="result"></h2>
+    </div>
+
+    <script>
+        function sayHello() {
+            const name =
+                document.getElementById("username").value;
+
+            document.getElementById("result").innerText =
+                "Hello, " + (name || "friend") + "!";
+        }
+    </script>
+
+</body>
+</html>
